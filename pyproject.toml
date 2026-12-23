@@ -41,7 +41,7 @@ Source = "https://github.com/EyalSec/fastapi-rasp"
 Issues = "https://github.com/EyalSec/fastapi-rasp/issues"
 Changelog = "https://github.com/EyalSec/fastapi-rasp/blob/main/CHANGELOG.md"
 Related = "https://eyalsec.com/docs/python-security-tools"
-"es-python: FastAPI runtime security" = "https://eyalsec.com/docs/fastapi-runtime-security"
+"es-python for FastAPI" = "https://eyalsec.com/docs/fastapi-runtime-security"
 "EyalSec documentation" = "https://eyalsec.com/docs"
 
 [tool.setuptools.packages.find]
