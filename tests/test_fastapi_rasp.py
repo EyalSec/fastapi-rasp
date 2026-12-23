@@ -8,7 +8,7 @@ import httpx
 import pytest
 from fastapi.testclient import TestClient
 
-import eyalsec_guard
+from fastapi_rasp import _guard
 from testapp import create_app
 
 
@@ -16,7 +16,7 @@ from testapp import create_app
 def summaries():
     got = []
     yield got
-    eyalsec_guard.uninstall()
+    _guard.uninstall()
 
 
 def b64pickle(obj):

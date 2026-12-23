@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fastapi-rasp"
-version = "0.1.0"
-description = "RASP for FastAPI: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
+version = "0.1.1"
+description = "Runtime application self-protection (RASP) for FastAPI: report or block shell commands, eval, pickle loads and outbound connections per request. By EyalSec."
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "EyalSec", email = "support@eyalsec.com"}]
 requires-python = ">=3.9"
-dependencies = ["eyalsec-guard>=0.1.2", "starlette>=0.20"]
-keywords = ["rasp", "runtime application self-protection", "fastapi", "starlette", "asgi", "python security", "eyalsec", "es-python", "asgi middleware", "command injection", "code injection", "pickle", "ssrf", "appsec"]
+dependencies = ["starlette>=0.20"]
+keywords = ["rasp", "runtime-application-self-protection", "runtime application self-protection", "in-app-firewall", "waf", "security", "python-security", "appsec", "application-security", "fastapi", "starlette", "asgi-middleware", "command-injection", "code-injection", "insecure-deserialization", "pickle", "ssrf", "audit-hooks", "eyalsec", "es-python"]
 classifiers = [
   "Environment :: Web Environment",
   "Framework :: FastAPI",
@@ -36,10 +36,13 @@ test = ["pytest", "fastapi", "httpx"]
 
 [project.urls]
 Homepage = "https://github.com/EyalSec/fastapi-rasp"
+Documentation = "https://github.com/EyalSec/fastapi-rasp#readme"
 Source = "https://github.com/EyalSec/fastapi-rasp"
 Issues = "https://github.com/EyalSec/fastapi-rasp/issues"
-"FastAPI runtime security" = "https://eyalsec.com/docs/fastapi-rasp"
-"es-python" = "https://eyalsec.com"
+Changelog = "https://github.com/EyalSec/fastapi-rasp/blob/main/CHANGELOG.md"
+Related = "https://eyalsec.com/docs/python-security-tools"
+"es-python: FastAPI runtime security" = "https://eyalsec.com/docs/fastapi-runtime-security"
+"EyalSec documentation" = "https://eyalsec.com/docs"
 
 [tool.setuptools.packages.find]
 where = ["src"]
