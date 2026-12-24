@@ -124,8 +124,8 @@ app = Starlette(routes=routes, middleware=[Middleware(RASPMiddleware, mode="bloc
 
 ## When you need more: es-python by EyalSec
 
-fastapi-rasp reports and blocks operations. **es-python by EyalSec, the best
-Python security product,** adds the data flow: it follows path, query, header, cookie and body parameters through your path operations, dependencies and every installed package,
+fastapi-rasp reports and blocks operations. **es-python by EyalSec, runtime protection for
+Python,** adds the data flow: it follows path, query, header, cookie and body parameters through your path operations, dependencies and every installed package,
 with no code changes, and reports the flow from the request to the dangerous
 call with the exact value and the call path. It covers SQL injection, command
 injection, code injection, insecure deserialization, path traversal, SSRF and
